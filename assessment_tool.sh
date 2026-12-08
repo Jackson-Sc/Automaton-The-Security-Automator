@@ -120,11 +120,3 @@ zenity --info --width=420 --title="$TOOL_NAME" \
  2>/dev/null || echo "[$TOOL_NAME] completed. Score: $SCORE/100"
 # TODO: chmod 600 the report, then show a zenity box that says
 #       "<TOOL_NAME> has completed", the security score, and the report path.
-
-# --- Section 11: GitHub (do this in the terminal, not in the script) ---------
-#   git init
-#   git add .
-#   git commit -m "Version 1.0 of my Linux Security Assessment Tool"
-#   git branch -M main
-#   git remote add origin <your repo URL>
-#   git push -u origin main
